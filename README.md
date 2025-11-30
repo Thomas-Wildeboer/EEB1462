@@ -1,4 +1,4 @@
-# Phylogenetic Inference (EEB1462) final project - graduate
+# Phylogenetic Inference (EEB1462) Final Project - Graduate
 
 This repository contains code and data for the final project of EEB1462 (Phylogenetic Inference) at UofT. The project explores the impact of genetic constraints on phylogenetic inference using simulations and various optimality criteria.
 
