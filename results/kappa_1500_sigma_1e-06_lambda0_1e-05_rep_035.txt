@@ -1,0 +1,30 @@
+TNT - max. ram = 100000.00 Mbytes 
+No ram used yet 
+Random seed is 5758 
+Reading from kappa_1500_sigma_1e-06_lambda0_1e-05_rep_035.tnt 
+Matrix (100x5, 16 states). Memory required for data:   0.13 Mbytes 
+Taxon names is ON 
+Space for 100000 trees in memory 
+Tree file: kappa_1500_sigma_1e-06_lambda0_1e-05_rep_035_mpts.tnttre 
+Repl. Algor.     Tree        Score       Best Score   Time       Rearrangs.
+9     FUSE    1000           ------      ------       0:00:00    3,415,818     
+Completed search.
+Total rearrangements examined: 3,415,818. 
+No target score defined.  Best score hit 10 times.
+Best score: 201.  2 trees retained. 
+2 trees saved to kappa_1500_sigma_1e-06_lambda0_1e-05_rep_035_mpts.tnttre           
+Closing kappa_1500_sigma_1e-06_lambda0_1e-05_rep_035_mpts.tnttre (with 2 trees saved)
+ 
+Note: for consensus calculation, trees will be 
+temporarily collapsed (when min. branch length = 0) 
+Strict consensus of 2 trees (0 taxa excluded) calculated, as tree 2 
+Selecting tree(s) 2,  
+1 trees selected 
+ 
+Tree 0: 
+   ,-- t4
+   |  ,-- t3
+|--|  |-- t7
+   `--+-- t9
+      `-- t8
+ 

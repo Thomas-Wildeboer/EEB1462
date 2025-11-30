@@ -1,0 +1,223 @@
+IQ-TREE version 3.0.1 for MacOS ARM 64-bit built May  5 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Thomas-MacBook-Pro-2.local (SSE4.2, 18 GB RAM)
+Command: ./../iqtree3 -s kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex -st MORPH -m ORDERED+FQ+G -ninit 1000 -nt AUTO -bb 1000 -wbt
+Seed:    868606 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Nov 29 23:51:00 2025
+Kernel:  SSE2 - auto-detect threads (11 CPU cores detected)
+
+Reading alignment file kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex ... Nexus format detected
+Alignment has 5 sequences with 100 columns, 24 distinct patterns
+25 parsimony-informative, 75 singleton sites, 0 constant sites
+     Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 4.79221e-05 secs using 41.73% CPU
+   1  t30    0.00%    failed      0.00%
+   2  t32    0.00%    failed      0.00%
+   3  t36    0.00%    failed      0.00%
+   4  t37    0.00%    failed      0.00%
+   5  t35    0.00%    failed      0.35%
+****  TOTAL    0.00%  5 sequences failed composition chi2 test (p-value<5%; df=2)
+Checking for duplicate sequences: done in 4.50611e-05 secs using 44.38% CPU
+Creating fast initial parsimony tree by random order stepwise addition...
+0.002 seconds, parsimony score: 144 (based on 100 sites)
+Generating 1000 samples for ultrafast bootstrap (seed: 868606)...
+
+NOTE: 0 MB RAM (0 GB) is required!
+Measuring multi-threading efficiency up to 11 CPU cores
+Increase to 10 rounds for branch lengths
+199778 trees examined
+Threads: 1 / Time: 11.000 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -470
+Threads: 2 / Time: 99.860 sec / Speedup: 0.110 / Efficiency: 6% / LogL: -470
+Determining AUTO threadcount: done in 110.861 secs using 45.33% CPU
+BEST NUMBER OF THREADS: 1
+
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -470.937
+2. Current log-likelihood: -456.482
+Optimal log-likelihood: -456.482
+Gamma shape alpha: 998.368
+Parameters optimization took 2 rounds (0.000 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 1.90735e-05 secs using 89.13% CPU
+Computing ML distances took 0.000038 sec (of wall-clock time) 0.000029 sec (of CPU time)
+WARNING: Some pairwise ML distances are too long (saturated)
+Setting up auxiliary I and S matrices: done in 1.5974e-05 secs using 62.6% CPU
+Constructing RapidNJ tree: done in 1.00136e-05 secs using 69.91% CPU
+Computing RapidNJ tree took 0.000047 sec (of wall-clock time) 0.000029 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -449.813
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 998 parsimony trees... 0.034 second
+Computing log-likelihood of 7 initial trees ... 0.000 seconds
+Current best score: -449.813
+
+Do NNI search on 9 best initial trees
+Optimizing NNI: done in 0.000154018 secs using 79.86% CPU
+Optimizing NNI: done in 0.00026083 secs using 99.3% CPU
+Optimizing NNI: done in 0.000247002 secs using 99.59% CPU
+Optimizing NNI: done in 0.000114918 secs using 100.1% CPU
+Optimizing NNI: done in 0.0003829 secs using 99.76% CPU
+Optimizing NNI: done in 0.000109911 secs using 101% CPU
+Optimizing NNI: done in 0.000113964 secs using 100% CPU
+Optimizing NNI: done in 0.000257015 secs using 99.99% CPU
+Optimizing NNI: done in 0.000105858 secs using 100.1% CPU
+Finish initializing candidate tree set (9)
+Current best tree score: -449.813 / CPU time: 0.037
+Number of iterations: 9
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Optimizing NNI: done in 0.00010705 secs using 99.95% CPU
+Iteration 10 / LogL: -456.108 / Time: 0h:1m:50s
+Optimizing NNI: done in 0.000211 secs using 99.05% CPU
+Optimizing NNI: done in 9.98974e-05 secs using 100.1% CPU
+Optimizing NNI: done in 0.000322104 secs using 99.97% CPU
+Optimizing NNI: done in 7.10487e-05 secs using 98.52% CPU
+Optimizing NNI: done in 0.000211 secs using 99.53% CPU
+Optimizing NNI: done in 0.000232935 secs using 98.31% CPU
+Optimizing NNI: done in 0.000328779 secs using 99.76% CPU
+Optimizing NNI: done in 8.98838e-05 secs using 100.1% CPU
+Optimizing NNI: done in 0.000102997 secs using 100% CPU
+Optimizing NNI: done in 0.000105858 secs using 100.1% CPU
+Iteration 20 / LogL: -449.813 / Time: 0h:1m:50s
+Optimizing NNI: done in 8.89301e-05 secs using 98.95% CPU
+Optimizing NNI: done in 8.89301e-05 secs using 98.95% CPU
+Optimizing NNI: done in 8.89301e-05 secs using 98.95% CPU
+Optimizing NNI: done in 0.000326157 secs using 99.65% CPU
+Optimizing NNI: done in 7.20024e-05 secs using 98.61% CPU
+Optimizing NNI: done in 0.000213146 secs using 99.93% CPU
+Optimizing NNI: done in 0.000211 secs using 99.53% CPU
+Optimizing NNI: done in 0.000106096 secs using 99.91% CPU
+Optimizing NNI: done in 0.000196934 secs using 99.53% CPU
+Optimizing NNI: done in 7.08103e-05 secs using 101.7% CPU
+Iteration 30 / LogL: -453.837 / Time: 0h:1m:50s (0h:4m:27s left)
+Optimizing NNI: done in 7.10487e-05 secs using 99.93% CPU
+Optimizing NNI: done in 8.10623e-05 secs using 98.69% CPU
+Optimizing NNI: done in 0.000213861 secs using 100.1% CPU
+Optimizing NNI: done in 9.01222e-05 secs using 98.75% CPU
+Optimizing NNI: done in 8.98838e-05 secs using 100.1% CPU
+Optimizing NNI: done in 8.10623e-05 secs using 99.92% CPU
+Optimizing NNI: done in 8.41618e-05 secs using 99.81% CPU
+Optimizing NNI: done in 0.000211954 secs using 100% CPU
+Optimizing NNI: done in 0.000184774 secs using 100.1% CPU
+Optimizing NNI: done in 8.89301e-05 secs using 101.2% CPU
+Iteration 40 / LogL: -453.942 / Time: 0h:1m:50s (0h:2m:50s left)
+Optimizing NNI: done in 8.2016e-05 secs using 98.76% CPU
+Optimizing NNI: done in 0.000192165 secs using 99.91% CPU
+Optimizing NNI: done in 9.70364e-05 secs using 99.96% CPU
+Optimizing NNI: done in 0.00019002 secs using 99.99% CPU
+Optimizing NNI: done in 0.000228167 secs using 99.49% CPU
+Optimizing NNI: done in 7.79629e-05 secs using 98.76% CPU
+Optimizing NNI: done in 7.39098e-05 secs using 101.5% CPU
+Optimizing NNI: done in 0.000216961 secs using 100% CPU
+Optimizing NNI: done in 0.000183821 secs using 100.1% CPU
+Optimizing NNI: done in 8.79765e-05 secs using 100% CPU
+Iteration 50 / LogL: -453.830 / Time: 0h:1m:50s (0h:1m:53s left)
+Log-likelihood cutoff on original alignment: -468.278
+UFBoot trees printed to kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.ufboot
+Optimizing NNI: done in 0.000198126 secs using 99.43% CPU
+Optimizing NNI: done in 9.08375e-05 secs using 100.2% CPU
+Optimizing NNI: done in 9.08375e-05 secs using 100.2% CPU
+Optimizing NNI: done in 7.41482e-05 secs using 99.8% CPU
+Optimizing NNI: done in 0.000180006 secs using 100% CPU
+Optimizing NNI: done in 9.10759e-05 secs using 99.92% CPU
+Optimizing NNI: done in 8.4877e-05 secs using 100.1% CPU
+Optimizing NNI: done in 8.29697e-05 secs using 101.2% CPU
+Optimizing NNI: done in 8.01086e-05 secs using 98.62% CPU
+Optimizing NNI: done in 8.51154e-05 secs using 99.86% CPU
+Iteration 60 / LogL: -454.241 / Time: 0h:1m:50s (0h:1m:15s left)
+Optimizing NNI: done in 0.000209093 secs using 99.96% CPU
+Optimizing NNI: done in 0.000236034 secs using 99.99% CPU
+Optimizing NNI: done in 9.39369e-05 secs using 100.1% CPU
+Optimizing NNI: done in 8.98838e-05 secs using 99.02% CPU
+Optimizing NNI: done in 8.98838e-05 secs using 100.1% CPU
+Optimizing NNI: done in 8.39233e-05 secs using 100.1% CPU
+Optimizing NNI: done in 0.000179052 secs using 99.97% CPU
+Optimizing NNI: done in 7.70092e-05 secs using 99.99% CPU
+Optimizing NNI: done in 9.89437e-05 secs using 100.1% CPU
+Optimizing NNI: done in 0.000179052 secs using 99.97% CPU
+Iteration 70 / LogL: -451.279 / Time: 0h:1m:50s (0h:0m:48s left)
+Optimizing NNI: done in 8.58307e-05 secs using 99.03% CPU
+Optimizing NNI: done in 0.000207901 secs using 99.57% CPU
+Optimizing NNI: done in 9.89437e-05 secs using 100.1% CPU
+Optimizing NNI: done in 8.39233e-05 secs using 100.1% CPU
+Optimizing NNI: done in 0.00018096 secs using 98.92% CPU
+Optimizing NNI: done in 7.82013e-05 secs using 99.74% CPU
+Optimizing NNI: done in 9.01222e-05 secs using 99.86% CPU
+Optimizing NNI: done in 7.79629e-05 secs using 100% CPU
+Optimizing NNI: done in 8.60691e-05 secs using 99.92% CPU
+Optimizing NNI: done in 8.41618e-05 secs using 98.62% CPU
+Iteration 80 / LogL: -453.830 / Time: 0h:1m:50s (0h:0m:28s left)
+Optimizing NNI: done in 8.29697e-05 secs using 98.83% CPU
+Optimizing NNI: done in 8.39233e-05 secs using 98.9% CPU
+Optimizing NNI: done in 0.000207901 secs using 100% CPU
+Optimizing NNI: done in 0.000178099 secs using 99.94% CPU
+Optimizing NNI: done in 0.000209093 secs using 99.48% CPU
+Optimizing NNI: done in 7.82013e-05 secs using 99.74% CPU
+Optimizing NNI: done in 9.89437e-05 secs using 100.1% CPU
+Optimizing NNI: done in 9.08375e-05 secs using 100.2% CPU
+Optimizing NNI: done in 7.70092e-05 secs using 99.99% CPU
+Optimizing NNI: done in 8.58307e-05 secs using 100.2% CPU
+Iteration 90 / LogL: -453.124 / Time: 0h:1m:51s (0h:0m:12s left)
+Optimizing NNI: done in 0.000211 secs using 99.53% CPU
+Optimizing NNI: done in 7.48634e-05 secs using 100.2% CPU
+Optimizing NNI: done in 0.000208855 secs using 99.59% CPU
+Optimizing NNI: done in 8.39233e-05 secs using 100.1% CPU
+Optimizing NNI: done in 0.000169992 secs using 99.42% CPU
+Optimizing NNI: done in 8.41618e-05 secs using 99.81% CPU
+Optimizing NNI: done in 0.000210047 secs using 99.5% CPU
+Optimizing NNI: done in 0.000169992 secs using 99.42% CPU
+Optimizing NNI: done in 7.70092e-05 secs using 99.99% CPU
+Optimizing NNI: done in 8.39233e-05 secs using 100.1% CPU
+Iteration 100 / LogL: -454.241 / Time: 0h:1m:51s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -468.532
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.994
+UFBoot trees printed to kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.ufboot
+Optimizing NNI: done in 8.51154e-05 secs using 98.69% CPU
+TREE SEARCH COMPLETED AFTER 101 ITERATIONS / Time: 0h:1m:51s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -449.813
+Optimal log-likelihood: -449.813
+Gamma shape alpha: 998.368
+Parameters optimization took 1 rounds (0.000 sec)
+BEST SCORE FOUND : -449.813
+Creating bootstrap support values...
+Split supports printed to NEXUS file kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.splits.nex
+Total tree length: 10.306
+
+Total number of iterations: 101
+CPU time used for tree search: 0.137 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.141 sec (0h:0m:0s)
+Total CPU time used: 50.401 sec (0h:0m:50s)
+Total wall-clock time used: 111.021 sec (0h:1m:51s)
+UFBoot trees printed to kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.ufboot
+
+Computing bootstrap consensus tree...
+Reading input file kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.splits.nex...
+5 taxa and 15 splits.
+Consensus tree written to kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.contree
+Reading input trees file kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.contree
+Log-likelihood of consensus tree: -461.126
+
+Analysis results written to: 
+  IQ-TREE report:                kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.iqtree
+  Maximum-likelihood tree:       kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.treefile
+  Likelihood distances:          kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.splits.nex
+  Consensus tree:                kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.contree
+  UFBoot trees:                  kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.ufboot
+  Screen log file:               kappa_1500_sigma_0.0001_lambda0_0.0001_rep_013.nex.log
+
+Date and Time: Sat Nov 29 23:52:51 2025

@@ -1,0 +1,38 @@
+log kappa_1_sigma_1e-06_lambda0_1e-05_rep_014.log;
+
+mxram 100000;
+rseed *;
+
+proc kappa_1_sigma_1e-06_lambda0_1e-05_rep_014.tnt;
+
+taxname =;
+
+hold 100000;
+
+xmult: replic 1000 ratchet 5 nodrift fuse 5 hits 10;
+xmult;
+
+tsave *kappa_1_sigma_1e-06_lambda0_1e-05_rep_014_mpts.tnttre;
+save;
+tsave/;
+
+nelsen *;
+tchoose /;
+tplot;
+
+run STATS.RUN;
+
+ttags =;
+blength *0;
+
+tsave *kappa_1_sigma_1e-06_lambda0_1e-05_rep_014_consensus_bootstraps.tnttre;
+
+resample boot replic 100 [xmult = replic 5 ratchet 3];
+
+save*;
+tsave/;
+
+ttags -;
+log/;
+proc/;
+quit;

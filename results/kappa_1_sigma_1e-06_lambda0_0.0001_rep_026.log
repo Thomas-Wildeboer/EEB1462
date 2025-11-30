@@ -1,0 +1,59 @@
+TNT - max. ram = 100000.00 Mbytes 
+No ram used yet 
+Random seed is 5758 
+Reading from kappa_1_sigma_1e-06_lambda0_0.0001_rep_026.tnt 
+Matrix (100x5, 16 states). Memory required for data:   0.13 Mbytes 
+Taxon names is ON 
+Space for 100000 trees in memory 
+Repl. Algor.     Tree        Score       Best Score   Time       Rearrangs.
+9     FUSE    1000           ------      ------       0:00:00    3,579,069     
+Completed search.
+Total rearrangements examined: 3,579,069. 
+No target score defined.  Best score hit 10 times.
+Best score: 203.  1 trees retained. 
+Tree file: kappa_1_sigma_1e-06_lambda0_0.0001_rep_026_mpts.tnttre 
+1 trees saved to kappa_1_sigma_1e-06_lambda0_0.0001_rep_026_mpts.tnttre           
+Closing kappa_1_sigma_1e-06_lambda0_0.0001_rep_026_mpts.tnttre (with 1 trees saved)
+ 
+Note: for consensus calculation, trees will be 
+temporarily collapsed (when min. branch length = 0) 
+Strict consensus of 1 trees (0 taxa excluded) calculated, as tree 1 
+Selecting tree(s) 1,  
+1 trees selected 
+ 
+Tree 0: 
+   ,-- t2
+|--|  ,-- t8
+   `--|  ,-- t7
+      `--|  ,-- t9
+         `----- t4
+ 
+Reading from STATS.RUN 
+Running STATS.RUN (with no arguments) 
+Macro language is ON 
+Macros: 50.5 Kb in use, 51.8 Kb free
+Report is ON 
+Floating point printing uses 3 digits 
+Consistency index  
+ 
+             0 
+               
+      0  0.941 
+ 
+Retention index  
+ 
+             0 
+               
+      0  0.500 
+ 
+Copied legends: "Tree 0. min. branch lengths" 
+Tree file: kappa_1_sigma_1e-06_lambda0_0.0001_rep_026_consensus_bootstraps.tnttre 
+Copied legends: "GC values, 100 replicates, cut=0 (tree 0) - Standard Bootstrap" 
+Average group support: 44.3 
+ 
+Saved tree-tags to file kappa_1_sigma_1e-06_lambda0_0.0001_rep_026_consensus_bootstraps.tnttre 
+Closing kappa_1_sigma_1e-06_lambda0_0.0001_rep_026_consensus_bootstraps.tnttre (with 1 trees saved)
+ 
+WARNING: 
+Existing tree-tags will be erased 
+ 

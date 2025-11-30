@@ -1,0 +1,9 @@
+TNT - max. ram = 100000.00 Mbytes 
+No ram used yet 
+Random seed is 5758 
+Reading from kappa_1500_sigma_0.0001_lambda0_1e-05_rep_046.tnt 
+Must specify number of taxa (4 or more) 
+Error reading kappa_1500_sigma_0.0001_lambda0_1e-05_rep_046.tnt 
+xread 100 2 t20 11111111111111111111111111111111111111111111111111111111111 
+           ^
+ 

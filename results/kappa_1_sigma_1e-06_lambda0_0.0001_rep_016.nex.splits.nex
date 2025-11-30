@@ -1,0 +1,35 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=5;
+TAXLABELS
+[1] 't8'
+[2] 't9'
+[3] 't4'
+[4] 't6'
+[5] 't7'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=5 nsplits=15;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	100	 4,
+	13	 3 4,
+	100	 5,
+	26	 1 2,
+	100	 1,
+	15	 2 5,
+	15	 1 3,
+	26	 2 4,
+	36	 3 5,
+	14	 2 3,
+	25	 1 4,
+	14	 1 5,
+	17	 4 5,
+;
+END; [Splits]
+

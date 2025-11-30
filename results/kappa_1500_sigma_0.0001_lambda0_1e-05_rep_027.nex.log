@@ -1,0 +1,26 @@
+IQ-TREE version 3.0.1 for MacOS ARM 64-bit built May  5 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Thomas-MacBook-Pro-2.local (SSE4.2, 18 GB RAM)
+Command: ./../iqtree3 -s kappa_1500_sigma_0.0001_lambda0_1e-05_rep_027.nex -st MORPH -m ORDERED+FQ+G -ninit 1000 -nt AUTO -bb 1000 -wbt
+Seed:    783578 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Nov 30 01:25:56 2025
+Kernel:  SSE2 - auto-detect threads (11 CPU cores detected)
+
+Reading alignment file kappa_1500_sigma_0.0001_lambda0_1e-05_rep_027.nex ... Nexus format detected
+Alignment has 3 sequences with 100 columns, 12 distinct patterns
+0 parsimony-informative, 100 singleton sites, 0 constant sites
+     Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.8147e-05 secs using 41.94% CPU
+   1  t16    0.00%    passed     46.77%
+   2  t14    0.00%    passed     75.28%
+   3  t19    0.00%    passed     54.63%
+****  TOTAL    0.00%  0 sequences failed composition chi2 test (p-value<5%; df=2)
+Checking for duplicate sequences: done in 3.69549e-05 secs using 48.71% CPU
+Creating fast initial parsimony tree by random order stepwise addition...
+WARNING: Constraint tree has all taxa and is bifurcating, which strictly enforces final tree!
+0.000 seconds, parsimony score: 0 (based on 100 sites)
+Generating 1000 samples for ultrafast bootstrap (seed: 783578)...
+ERROR: It makes no sense to perform bootstrap with less than 4 sequences.

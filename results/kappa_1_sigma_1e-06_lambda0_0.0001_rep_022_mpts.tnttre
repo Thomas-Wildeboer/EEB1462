@@ -1,0 +1,5 @@
+tread 'tree(s) from TNT, for data in kappa_1_sigma_1e-06_lambda0_0.0001_rep_022.tnt'
+(t2 (t8 (t6 (t9 t7 ))))*
+(t2 (t8 (t9 (t6 t7 ))))*
+(t2 ((t8 t9 )(t6 t7 )));
+proc-;

@@ -1,0 +1,3 @@
+tread 'tree(s) from TNT, for data in kappa_1500_sigma_0.0001_lambda0_0.0001_rep_018.tnt'
+(t15 =0/ (t21 =5/ (t22 =14/ t23 =13/ )=1/65 )=0/100 )=/ ;
+proc-;
